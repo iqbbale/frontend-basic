@@ -1,0 +1,625 @@
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  nav {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 14px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  /* Hero Section Mobile */
+  .hero {
+    flex-direction: column;
+    padding: 120px 20px 20px;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+
+  .blockchain-visual {
+    position: relative;
+    right: auto;
+    top: auto;
+    transform: none;
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    margin: 0 auto 40px;
+  }
+
+  .cube-3d {
+    width: 60px;
+    height: 60px;
+  }
+
+  .cube-face {
+    width: 60px;
+    height: 60px;
+    font-size: 8px;
+  }
+
+  .cube-front,
+  .cube-back,
+  .cube-right,
+  .cube-left {
+    transform-origin: center;
+  }
+  .cube-front {
+    transform: rotateY(0deg) translateZ(30px);
+  }
+  .cube-back {
+    transform: rotateY(180deg) translateZ(30px);
+  }
+  .cube-right {
+    transform: rotateY(90deg) translateZ(30px);
+  }
+  .cube-left {
+    transform: rotateY(-90deg) translateZ(30px);
+  }
+  .cube-top {
+    transform: rotateX(90deg) translateZ(30px);
+  }
+  .cube-bottom {
+    transform: rotateX(-90deg) translateZ(30px);
+  }
+
+  .cube-3d:nth-child(1) {
+    transform: translate3d(0, -100px, 0) scale(0.8);
+  }
+  .cube-3d:nth-child(2) {
+    transform: translate3d(-80px, 0, -80px) scale(0.8);
+  }
+  .cube-3d:nth-child(3) {
+    transform: translate3d(80px, 0, -80px) scale(0.8);
+  }
+  .cube-3d:nth-child(4) {
+    transform: translate3d(-80px, 0, 80px) scale(0.8);
+  }
+  .cube-3d:nth-child(5) {
+    transform: translate3d(80px, 0, 80px) scale(0.8);
+  }
+  .cube-3d:nth-child(6) {
+    transform: translate3d(0, 100px, 0) scale(0.8);
+  }
+
+  .cube-id {
+    font-size: 10px;
+  }
+
+  .cube-hash {
+    font-size: 7px;
+  }
+
+  .blockchain-info {
+    bottom: -50px;
+  }
+
+  .blockchain-info p {
+    font-size: 10px;
+  }
+
+  .profile-section {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .profile-image-large {
+    width: 220px;
+    height: 280px;
+  }
+
+  .profile-placeholder {
+    font-size: 100px;
+  }
+
+  .profile-info h2 {
+    font-size: 28px;
+  }
+
+  .profile-role {
+    font-size: 16px;
+  }
+
+  .profile-description {
+    font-size: 14px;
+  }
+
+  .profile-stats {
+    gap: 30px;
+  }
+
+  .stat-number {
+    font-size: 28px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  .social-link {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Language Section Mobile */
+  .language-section {
+    padding: 60px 20px;
+    min-height: auto;
+  }
+
+  .language-section h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  .languages {
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  .language-icon {
+    width: 100px;
+    height: 100px;
+    font-size: 36px;
+    margin: 0 auto 20px;
+  }
+
+  .language-item h3 {
+    font-size: 24px;
+  }
+
+  .description {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  /* Welcome Section Mobile */
+  .welcome-section {
+    padding: 60px 20px;
+    min-height: auto;
+  }
+
+  .atom-visual {
+    width: 300px;
+    height: 300px;
+    margin-bottom: 40px;
+  }
+
+  .atom-core {
+    width: 80px;
+    height: 80px;
+  }
+
+  .orbit1 {
+    width: 150px;
+    height: 150px;
+  }
+  .orbit2 {
+    width: 225px;
+    height: 225px;
+  }
+  .orbit3 {
+    width: 300px;
+    height: 300px;
+  }
+
+  .nebula {
+    display: none;
+  }
+
+  .star {
+    width: 2px;
+    height: 2px;
+  }
+
+  .star.bright {
+    width: 3px;
+    height: 3px;
+  }
+
+  .welcome-section h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+    padding: 0 10px;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 0 10px;
+  }
+
+  .footer-column {
+    text-align: center;
+  }
+
+  .footer-column h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 10px;
+  }
+
+  .footer-column ul li a {
+    font-size: 14px;
+  }
+}
+
+/* Tablet Responsive */
+@media (min-width: 769px) and (max-width: 1024px) {
+  nav {
+    padding: 20px 30px;
+  }
+
+  .nav-links {
+    gap: 25px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 0 30px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .blockchain-visual {
+    width: 450px;
+    height: 450px;
+    right: 5%;
+  }
+
+  .cube-3d {
+    width: 70px;
+    height: 70px;
+  }
+
+  .cube-face {
+    width: 70px;
+    height: 70px;
+    font-size: 9px;
+  }
+
+  .cube-front {
+    transform: rotateY(0deg) translateZ(35px);
+  }
+  .cube-back {
+    transform: rotateY(180deg) translateZ(35px);
+  }
+  .cube-right {
+    transform: rotateY(90deg) translateZ(35px);
+  }
+  .cube-left {
+    transform: rotateY(-90deg) translateZ(35px);
+  }
+  .cube-top {
+    transform: rotateX(90deg) translateZ(35px);
+  }
+  .cube-bottom {
+    transform: rotateX(-90deg) translateZ(35px);
+  }
+
+  .cube-id {
+    font-size: 11px;
+  }
+
+  .cube-hash {
+    font-size: 7px;
+  }
+
+  .blockchain-info p {
+    font-size: 11px;
+  }
+
+  .profile-section {
+    right: 30px;
+  }
+
+  .profile-image {
+    width: 220px;
+    height: 300px;
+  }
+
+  .language-section {
+    padding: 80px 30px;
+  }
+
+  .language-section h2 {
+    font-size: 40px;
+  }
+
+  .language-icon {
+    width: 120px;
+    height: 120px;
+  }
+
+  .language-item h3 {
+    font-size: 28px;
+  }
+
+  .welcome-section {
+    padding: 80px 30px;
+  }
+
+  .atom-visual {
+    width: 450px;
+    height: 450px;
+    margin-bottom: 40px;
+  }
+
+  .atom-core {
+    width: 120px;
+    height: 120px;
+  }
+
+  .orbit1 {
+    width: 225px;
+    height: 225px;
+  }
+  .orbit2 {
+    width: 340px;
+    height: 340px;
+  }
+  .orbit3 {
+    width: 450px;
+    height: 450px;
+  }
+
+  .nebula {
+    width: 120px;
+    height: 120px;
+    filter: blur(30px);
+  }
+
+  .star {
+    width: 2px;
+    height: 2px;
+  }
+
+  .star.bright {
+    width: 3px;
+    height: 3px;
+  }
+
+  .welcome-section h2 {
+    font-size: 42px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+/* Small Mobile (iPhone SE, etc) */
+@media (max-width: 375px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .blockchain-visual {
+    max-width: 280px;
+    height: 280px;
+  }
+
+  .blockchain-visual {
+    max-width: 320px;
+    height: 320px;
+  }
+
+  .cube-3d {
+    width: 50px;
+    height: 50px;
+  }
+
+  .cube-face {
+    width: 50px;
+    height: 50px;
+    font-size: 7px;
+  }
+
+  .cube-front {
+    transform: rotateY(0deg) translateZ(25px);
+  }
+  .cube-back {
+    transform: rotateY(180deg) translateZ(25px);
+  }
+  .cube-right {
+    transform: rotateY(90deg) translateZ(25px);
+  }
+  .cube-left {
+    transform: rotateY(-90deg) translateZ(25px);
+  }
+  .cube-top {
+    transform: rotateX(90deg) translateZ(25px);
+  }
+  .cube-bottom {
+    transform: rotateX(-90deg) translateZ(25px);
+  }
+
+  .cube-3d:nth-child(1) {
+    transform: translate3d(0, -70px, 0) scale(0.7);
+  }
+  .cube-3d:nth-child(2) {
+    transform: translate3d(-60px, 0, -60px) scale(0.7);
+  }
+  .cube-3d:nth-child(3) {
+    transform: translate3d(60px, 0, -60px) scale(0.7);
+  }
+  .cube-3d:nth-child(4) {
+    transform: translate3d(-60px, 0, 60px) scale(0.7);
+  }
+  .cube-3d:nth-child(5) {
+    transform: translate3d(60px, 0, 60px) scale(0.7);
+  }
+  .cube-3d:nth-child(6) {
+    transform: translate3d(0, 70px, 0) scale(0.7);
+  }
+
+  .cube-id {
+    font-size: 9px;
+  }
+
+  .cube-hash {
+    font-size: 6px;
+  }
+
+  .blockchain-info {
+    bottom: -45px;
+  }
+
+  .blockchain-info p {
+    font-size: 9px;
+  }
+
+  .transaction-count {
+    font-size: 11px;
+  }
+
+  .profile-container {
+    flex-direction: column;
+    gap: 40px;
+    padding: 0 20px;
+  }
+
+  .profile-image-large {
+    width: 280px;
+    height: 350px;
+  }
+
+  .profile-placeholder {
+    font-size: 120px;
+  }
+
+  .profile-info h2 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .profile-role {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .profile-description {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .profile-stats {
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .stat-number {
+    font-size: 36px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+  }
+
+  .profile-social {
+    justify-content: center;
+  }
+
+  .profile-image {
+    width: 180px;
+    height: 240px;
+  }
+
+  .language-section h2 {
+    font-size: 28px;
+  }
+
+  .language-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 28px;
+  }
+
+  .language-item h3 {
+    font-size: 20px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .atom-visual {
+    width: 250px;
+    height: 250px;
+  }
+
+  .atom-core {
+    width: 60px;
+    height: 60px;
+  }
+
+  .orbit1 {
+    width: 125px;
+    height: 125px;
+  }
+  .orbit2 {
+    width: 190px;
+    height: 190px;
+  }
+  .orbit3 {
+    width: 250px;
+    height: 250px;
+  }
+
+  .nebula {
+    display: none;
+  }
+
+  .star {
+    width: 1.5px;
+    height: 1.5px;
+  }
+
+  .star.bright {
+    width: 2px;
+    height: 2px;
+  }
+
+  .welcome-section h2 {
+    font-size: 24px;
+  }
+}

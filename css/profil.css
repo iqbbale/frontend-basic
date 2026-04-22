@@ -1,0 +1,142 @@
+/* Profile Page - New Page 2 */
+.profile-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 50px;
+  position: relative;
+}
+
+.profile-container {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  gap: 80px;
+  align-items: center;
+}
+
+.profile-image-large {
+  width: 400px;
+  height: 500px;
+  background: linear-gradient(
+    135deg,
+    rgba(100, 150, 255, 0.2),
+    rgba(50, 100, 200, 0.1)
+  );
+  background: url(../img/Cuplikan_layar_2025-11-08_112157-removebg-preview.png);
+  border-radius: 20px;
+  border: 3px solid rgba(100, 150, 255, 0.4);
+  box-shadow: 0 0 60px rgba(100, 150, 255, 0.3);
+  backdrop-filter: blur(10px);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-image-large::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(100, 150, 255, 0.15) 50%,
+    transparent 70%
+  );
+  animation: shimmerProfile 4s infinite;
+}
+
+@keyframes shimmerProfile {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.profile-placeholder {
+  font-size: 180px;
+  color: rgba(100, 150, 255, 0.4);
+  z-index: 1;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-info h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  font-weight: 300;
+  letter-spacing: 2px;
+}
+
+.profile-role {
+  font-size: 24px;
+  color: rgba(100, 200, 255, 1);
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.profile-description {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.profile-stats {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 40px;
+}
+
+.stat-item {
+  text-align: left;
+}
+
+.stat-number {
+  font-size: 48px;
+  font-weight: bold;
+  color: rgba(100, 200, 255, 1);
+  text-shadow: 0 0 20px rgba(100, 200, 255, 0.5);
+}
+
+.stat-label {
+  font-size: 14px;
+  opacity: 0.7;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+.profile-social {
+  display: flex;
+  gap: 20px;
+}
+
+.social-link {
+  width: 50px;
+  height: 50px;
+  border: 2px solid rgba(100, 150, 255, 0.5);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(100, 200, 255, 1);
+  text-decoration: none;
+  transition: all 0.3s;
+  backdrop-filter: blur(5px);
+  background: rgba(100, 150, 255, 0.1);
+}
+
+.social-link:hover {
+  border-color: rgba(100, 200, 255, 1);
+  box-shadow: 0 0 20px rgba(100, 200, 255, 0.6);
+  transform: translateY(-5px);
+  background: rgba(100, 150, 255, 0.2);
+}
